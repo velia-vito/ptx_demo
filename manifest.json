@@ -1,11 +1,11 @@
 {
-    "name": "ptx editor demo",
-    "short_name": "ptx editor",
+    "name": "headcanon",
+    "short_name": "hc editor",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "Shows what ptx_editor can do, up to 100 million words.",
+    "description": "Shows what hc_editor can do, up to 100 million words.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
